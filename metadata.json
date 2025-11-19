@@ -1,0 +1,7 @@
+{
+  "name": "Farmaceuta PL - Egzamin",
+  "description": "Kompleksowa aplikacja przygotowująca do egzaminu z języka polskiego dla farmaceutów (Dz. U. 2022 poz. 734).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
